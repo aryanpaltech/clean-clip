@@ -1,0 +1,30 @@
+# Python / Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Runtime Media, Recordings & Outputs
+recordings/
+clips/
+export/
+chat/
+logs/
+*.mp4
+*.mkv
+*.ts
+*.wav
+*.mp3
+*.m4a
+*.srt
+*.ass
+*.csv
+*.log
+*.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
